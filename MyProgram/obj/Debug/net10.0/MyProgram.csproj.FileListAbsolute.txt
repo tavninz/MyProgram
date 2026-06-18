@@ -1,0 +1,14 @@
+/Users/ninz/RiderProjects/MyProgram/MyProgram/bin/Debug/net10.0/MyProgram
+/Users/ninz/RiderProjects/MyProgram/MyProgram/bin/Debug/net10.0/MyProgram.deps.json
+/Users/ninz/RiderProjects/MyProgram/MyProgram/bin/Debug/net10.0/MyProgram.runtimeconfig.json
+/Users/ninz/RiderProjects/MyProgram/MyProgram/bin/Debug/net10.0/MyProgram.dll
+/Users/ninz/RiderProjects/MyProgram/MyProgram/bin/Debug/net10.0/MyProgram.pdb
+/Users/ninz/RiderProjects/MyProgram/MyProgram/obj/Debug/net10.0/MyProgram.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ninz/RiderProjects/MyProgram/MyProgram/obj/Debug/net10.0/MyProgram.AssemblyInfoInputs.cache
+/Users/ninz/RiderProjects/MyProgram/MyProgram/obj/Debug/net10.0/MyProgram.AssemblyInfo.cs
+/Users/ninz/RiderProjects/MyProgram/MyProgram/obj/Debug/net10.0/MyProgram.csproj.CoreCompileInputs.cache
+/Users/ninz/RiderProjects/MyProgram/MyProgram/obj/Debug/net10.0/MyProgram.dll
+/Users/ninz/RiderProjects/MyProgram/MyProgram/obj/Debug/net10.0/refint/MyProgram.dll
+/Users/ninz/RiderProjects/MyProgram/MyProgram/obj/Debug/net10.0/MyProgram.pdb
+/Users/ninz/RiderProjects/MyProgram/MyProgram/obj/Debug/net10.0/MyProgram.genruntimeconfig.cache
+/Users/ninz/RiderProjects/MyProgram/MyProgram/obj/Debug/net10.0/ref/MyProgram.dll
