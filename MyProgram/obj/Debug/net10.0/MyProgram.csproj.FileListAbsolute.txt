@@ -12,3 +12,4 @@
 /Users/ninz/RiderProjects/MyProgram/MyProgram/obj/Debug/net10.0/MyProgram.pdb
 /Users/ninz/RiderProjects/MyProgram/MyProgram/obj/Debug/net10.0/MyProgram.genruntimeconfig.cache
 /Users/ninz/RiderProjects/MyProgram/MyProgram/obj/Debug/net10.0/ref/MyProgram.dll
+/Users/ninz/RiderProjects/MyProgram/MyProgram/obj/Debug/net10.0/MyProgram.sourcelink.json

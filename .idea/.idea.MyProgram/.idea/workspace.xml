@@ -13,7 +13,19 @@
     <configurations />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="20237ab1-805f-4fbc-acf6-a67e3c490f27" name="Changes" comment="" />
+    <list default="true" id="20237ab1-805f-4fbc-acf6-a67e3c490f27" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.MyProgram/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.MyProgram/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MyProgram/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MyProgram/Program.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MyProgram/bin/Debug/net10.0/MyProgram.dll" beforeDir="false" afterPath="$PROJECT_DIR$/MyProgram/bin/Debug/net10.0/MyProgram.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MyProgram/bin/Debug/net10.0/MyProgram.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/MyProgram/bin/Debug/net10.0/MyProgram.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MyProgram/obj/Debug/net10.0/MyProgram.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MyProgram/obj/Debug/net10.0/MyProgram.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MyProgram/obj/Debug/net10.0/MyProgram.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/MyProgram/obj/Debug/net10.0/MyProgram.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MyProgram/obj/Debug/net10.0/MyProgram.csproj.FileListAbsolute.txt" beforeDir="false" afterPath="$PROJECT_DIR$/MyProgram/obj/Debug/net10.0/MyProgram.csproj.FileListAbsolute.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MyProgram/obj/Debug/net10.0/MyProgram.dll" beforeDir="false" afterPath="$PROJECT_DIR$/MyProgram/obj/Debug/net10.0/MyProgram.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MyProgram/obj/Debug/net10.0/MyProgram.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/MyProgram/obj/Debug/net10.0/MyProgram.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MyProgram/obj/Debug/net10.0/ref/MyProgram.dll" beforeDir="false" afterPath="$PROJECT_DIR$/MyProgram/obj/Debug/net10.0/ref/MyProgram.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MyProgram/obj/Debug/net10.0/refint/MyProgram.dll" beforeDir="false" afterPath="$PROJECT_DIR$/MyProgram/obj/Debug/net10.0/refint/MyProgram.dll" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -40,7 +52,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
-    ".NET Project.MyProgram.executor": "Debug",
+    ".NET Project.MyProgram.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
@@ -49,7 +61,7 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "cidr.known.project.marker": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main",
+    "git-widget-placeholder": "Int-DataType",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
